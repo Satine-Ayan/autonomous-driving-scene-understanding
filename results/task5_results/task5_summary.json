@@ -1,0 +1,11 @@
+{
+  "COCO_no_finetuning_mIoU": 0.5457,
+  "finetuned_model_mIoU": 0.7707,
+  "cityscapes_model_mIoU": 0.8168,
+  "training_details": {
+    "epochs": 5,
+    "lr": 5e-05,
+    "batch_size": 1,
+    "starting_checkpoint": "eomt_coco.bin"
+  }
+}

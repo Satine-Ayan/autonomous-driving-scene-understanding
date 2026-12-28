@@ -1,0 +1,35 @@
+trainer:
+  max_epochs: 5
+  logger:
+    class_path: lightning.pytorch.loggers.TensorBoardLogger
+    init_args:
+      save_dir: "tb_logs"
+      name: "finetune"
+  callbacks:
+    - class_path: lightning.pytorch.callbacks.ModelCheckpoint
+      init_args:
+        dirpath: "/content/drive/MyDrive/MLDL_PACKAGE/task5_results/checkpoints"
+        filename: "finetune-epoch{epoch:02d}"
+        monitor: "metrics/val_iou_all"
+        mode: "max"
+        save_top_k: 3
+        every_n_epochs: 1
+model:
+  class_path: training.mask_classification_semantic.MaskClassificationSemantic
+  init_args:
+    attn_mask_annealing_enabled: False
+    lr: 5e-5
+    load_ckpt_class_head: False
+    network:
+      class_path: models.eomt.EoMT
+      init_args:
+        num_q: 200
+        num_blocks: 3
+        encoder:
+          class_path: models.vit.ViT
+          init_args:
+            backbone_name: vit_base_patch14_reg4_dinov2
+data:
+  class_path: datasets.cityscapes_semantic.CityscapesSemantic
+  init_args:
+    img_size: [640, 640]

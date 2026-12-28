@@ -1,0 +1,134 @@
+{
+  "0.5": {
+    "SMIYC_RA21": {
+      "AuPRC": 69.45,
+      "FPR95": 14.1
+    },
+    "SMIYC_RO21": {
+      "AuPRC": 84.27,
+      "FPR95": 4.43
+    },
+    "FS_LostFound": {
+      "AuPRC": 16.85,
+      "FPR95": 10.19
+    },
+    "FS_Static": {
+      "AuPRC": 62.36,
+      "FPR95": 39.03
+    },
+    "RoadAnomaly": {
+      "AuPRC": 67.8,
+      "FPR95": 25.53
+    }
+  },
+  "0.75": {
+    "SMIYC_RA21": {
+      "AuPRC": 69.54,
+      "FPR95": 14.1
+    },
+    "SMIYC_RO21": {
+      "AuPRC": 84.25,
+      "FPR95": 4.48
+    },
+    "FS_LostFound": {
+      "AuPRC": 16.86,
+      "FPR95": 10.19
+    },
+    "FS_Static": {
+      "AuPRC": 62.37,
+      "FPR95": 39.02
+    },
+    "RoadAnomaly": {
+      "AuPRC": 67.91,
+      "FPR95": 25.52
+    }
+  },
+  "1.0": {
+    "SMIYC_RA21": {
+      "AuPRC": 69.61,
+      "FPR95": 14.1
+    },
+    "SMIYC_RO21": {
+      "AuPRC": 84.24,
+      "FPR95": 4.49
+    },
+    "FS_LostFound": {
+      "AuPRC": 16.86,
+      "FPR95": 10.18
+    },
+    "FS_Static": {
+      "AuPRC": 62.37,
+      "FPR95": 39.02
+    },
+    "RoadAnomaly": {
+      "AuPRC": 67.97,
+      "FPR95": 25.52
+    }
+  },
+  "1.1": {
+    "SMIYC_RA21": {
+      "AuPRC": 69.64,
+      "FPR95": 14.1
+    },
+    "SMIYC_RO21": {
+      "AuPRC": 84.24,
+      "FPR95": 4.5
+    },
+    "FS_LostFound": {
+      "AuPRC": 16.86,
+      "FPR95": 10.18
+    },
+    "FS_Static": {
+      "AuPRC": 62.37,
+      "FPR95": 39.02
+    },
+    "RoadAnomaly": {
+      "AuPRC": 68.0,
+      "FPR95": 25.52
+    }
+  },
+  "1.5": {
+    "SMIYC_RA21": {
+      "AuPRC": 69.69,
+      "FPR95": 14.1
+    },
+    "SMIYC_RO21": {
+      "AuPRC": 84.24,
+      "FPR95": 4.51
+    },
+    "FS_LostFound": {
+      "AuPRC": 16.87,
+      "FPR95": 10.17
+    },
+    "FS_Static": {
+      "AuPRC": 62.38,
+      "FPR95": 39.02
+    },
+    "RoadAnomaly": {
+      "AuPRC": 68.07,
+      "FPR95": 25.51
+    }
+  },
+  "2.0": {
+    "SMIYC_RA21": {
+      "AuPRC": 69.78,
+      "FPR95": 14.1
+    },
+    "SMIYC_RO21": {
+      "AuPRC": 84.24,
+      "FPR95": 4.52
+    },
+    "FS_LostFound": {
+      "AuPRC": 16.88,
+      "FPR95": 10.17
+    },
+    "FS_Static": {
+      "AuPRC": 62.38,
+      "FPR95": 39.02
+    },
+    "RoadAnomaly": {
+      "AuPRC": 68.13,
+      "FPR95": 25.5
+    }
+  }
+}

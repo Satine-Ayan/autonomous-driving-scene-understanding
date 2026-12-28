@@ -1,0 +1,272 @@
+{
+  "EoMT_COCO": {
+    "MSP": {
+      "SMIYC_RA21": {
+        "AuPRC": 34.56,
+        "FPR95": 88.31
+      },
+      "SMIYC_RO21": {
+        "AuPRC": 4.01,
+        "FPR95": 100.0
+      },
+      "FS_LostFound": {
+        "AuPRC": 3.33,
+        "FPR95": 97.25
+      },
+      "FS_Static": {
+        "AuPRC": 3.92,
+        "FPR95": 99.85
+      },
+      "RoadAnomaly": {
+        "AuPRC": 18.58,
+        "FPR95": 97.01
+      }
+    },
+    "MaxLogit": {
+      "SMIYC_RA21": {
+        "AuPRC": 35.16,
+        "FPR95": 88.07
+      },
+      "SMIYC_RO21": {
+        "AuPRC": 4.01,
+        "FPR95": 100.0
+      },
+      "FS_LostFound": {
+        "AuPRC": 3.33,
+        "FPR95": 97.28
+      },
+      "FS_Static": {
+        "AuPRC": 3.99,
+        "FPR95": 99.85
+      },
+      "RoadAnomaly": {
+        "AuPRC": 18.82,
+        "FPR95": 96.93
+      }
+    },
+    "MaxEntropy": {
+      "SMIYC_RA21": {
+        "AuPRC": 43.11,
+        "FPR95": 74.71
+      },
+      "SMIYC_RO21": {
+        "AuPRC": 7.54,
+        "FPR95": 100.0
+      },
+      "FS_LostFound": {
+        "AuPRC": 3.5,
+        "FPR95": 97.15
+      },
+      "FS_Static": {
+        "AuPRC": 4.08,
+        "FPR95": 99.64
+      },
+      "RoadAnomaly": {
+        "AuPRC": 21.1,
+        "FPR95": 96.37
+      }
+    },
+    "RbA": {
+      "SMIYC_RA21": {
+        "AuPRC": 15.07,
+        "FPR95": 76.88
+      },
+      "SMIYC_RO21": {
+        "AuPRC": 28.65,
+        "FPR95": 99.91
+      },
+      "FS_LostFound": {
+        "AuPRC": 0.22,
+        "FPR95": 97.03
+      },
+      "FS_Static": {
+        "AuPRC": 2.56,
+        "FPR95": 94.07
+      },
+      "RoadAnomaly": {
+        "AuPRC": 15.73,
+        "FPR95": 88.29
+      }
+    }
+  },
+  "EoMT_Cityscapes": {
+    "MSP": {
+      "SMIYC_RA21": {
+        "AuPRC": 69.61,
+        "FPR95": 14.1
+      },
+      "SMIYC_RO21": {
+        "AuPRC": 84.24,
+        "FPR95": 4.49
+      },
+      "FS_LostFound": {
+        "AuPRC": 16.86,
+        "FPR95": 10.18
+      },
+      "FS_Static": {
+        "AuPRC": 62.37,
+        "FPR95": 39.02
+      },
+      "RoadAnomaly": {
+        "AuPRC": 67.98,
+        "FPR95": 25.52
+      }
+    },
+    "MaxLogit": {
+      "SMIYC_RA21": {
+        "AuPRC": 69.39,
+        "FPR95": 14.38
+      },
+      "SMIYC_RO21": {
+        "AuPRC": 84.09,
+        "FPR95": 4.62
+      },
+      "FS_LostFound": {
+        "AuPRC": 16.8,
+        "FPR95": 9.95
+      },
+      "FS_Static": {
+        "AuPRC": 62.5,
+        "FPR95": 39.88
+      },
+      "RoadAnomaly": {
+        "AuPRC": 67.42,
+        "FPR95": 25.53
+      }
+    },
+    "MaxEntropy": {
+      "SMIYC_RA21": {
+        "AuPRC": 69.81,
+        "FPR95": 14.35
+      },
+      "SMIYC_RO21": {
+        "AuPRC": 84.28,
+        "FPR95": 4.62
+      },
+      "FS_LostFound": {
+        "AuPRC": 19.27,
+        "FPR95": 9.94
+      },
+      "FS_Static": {
+        "AuPRC": 60.63,
+        "FPR95": 40.45
+      },
+      "RoadAnomaly": {
+        "AuPRC": 69.88,
+        "FPR95": 25.13
+      }
+    },
+    "RbA": {
+      "SMIYC_RA21": {
+        "AuPRC": 65.35,
+        "FPR95": 95.59
+      },
+      "SMIYC_RO21": {
+        "AuPRC": 80.74,
+        "FPR95": 99.91
+      },
+      "FS_LostFound": {
+        "AuPRC": 16.52,
+        "FPR95": 5.8
+      },
+      "FS_Static": {
+        "AuPRC": 64.48,
+        "FPR95": 73.94
+      },
+      "RoadAnomaly": {
+        "AuPRC": 66.65,
+        "FPR95": 21.53
+      }
+    }
+  },
+  "EoMT_Finetuned": {
+    "MSP": {
+      "SMIYC_RA21": {
+        "AuPRC": 64.22,
+        "FPR95": 91.04
+      },
+      "SMIYC_RO21": {
+        "AuPRC": 74.55,
+        "FPR95": 1.22
+      },
+      "FS_LostFound": {
+        "AuPRC": 46.91,
+        "FPR95": 19.04
+      },
+      "FS_Static": {
+        "AuPRC": 51.57,
+        "FPR95": 27.8
+      },
+      "RoadAnomaly": {
+        "AuPRC": 59.27,
+        "FPR95": 22.25
+      }
+    },
+    "MaxLogit": {
+      "SMIYC_RA21": {
+        "AuPRC": 62.56,
+        "FPR95": 96.72
+      },
+      "SMIYC_RO21": {
+        "AuPRC": 74.68,
+        "FPR95": 1.11
+      },
+      "FS_LostFound": {
+        "AuPRC": 47.19,
+        "FPR95": 18.56
+      },
+      "FS_Static": {
+        "AuPRC": 52.18,
+        "FPR95": 26.99
+      },
+      "RoadAnomaly": {
+        "AuPRC": 59.31,
+        "FPR95": 24.45
+      }
+    },
+    "MaxEntropy": {
+      "SMIYC_RA21": {
+        "AuPRC": 60.69,
+        "FPR95": 97.53
+      },
+      "SMIYC_RO21": {
+        "AuPRC": 77.26,
+        "FPR95": 0.87
+      },
+      "FS_LostFound": {
+        "AuPRC": 46.79,
+        "FPR95": 18.2
+      },
+      "FS_Static": {
+        "AuPRC": 53.78,
+        "FPR95": 27.05
+      },
+      "RoadAnomaly": {
+        "AuPRC": 60.04,
+        "FPR95": 39.9
+      }
+    },
+    "RbA": {
+      "SMIYC_RA21": {
+        "AuPRC": 40.42,
+        "FPR95": 99.99
+      },
+      "SMIYC_RO21": {
+        "AuPRC": 60.0,
+        "FPR95": 76.44
+      },
+      "FS_LostFound": {
+        "AuPRC": 47.57,
+        "FPR95": 79.94
+      },
+      "FS_Static": {
+        "AuPRC": 48.79,
+        "FPR95": 84.27
+      },
+      "RoadAnomaly": {
+        "AuPRC": 54.64,
+        "FPR95": 94.57
+      }
+    }
+  }
+}
